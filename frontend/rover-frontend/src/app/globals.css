@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  background: radial-gradient(1200px 600px at 80% -10%, rgba(56, 189, 248, 0.08), transparent),
+    #0a0e17;
+  color: #e2e8f0;
+}
+
+::selection {
+  background: rgba(56, 189, 248, 0.3);
+}
+
+/* Thin custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #0d1320;
+}
+::-webkit-scrollbar-thumb {
+  background: #26324a;
+  border-radius: 6px;
+  border: 2px solid #0d1320;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #38507a;
+}
+
+@layer components {
+  .card {
+    @apply rounded-xl border border-line bg-base-800/80 backdrop-blur-sm shadow-card;
+  }
+  .card-pad {
+    @apply p-5;
+  }
+  .stat-label {
+    @apply text-xs uppercase tracking-wider text-slate-400;
+  }
+  .stat-value {
+    @apply text-2xl font-semibold text-slate-100;
+  }
+  .pill {
+    @apply inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-xs font-medium;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  .btn-primary {
+    @apply btn bg-accent text-base-900 hover:bg-sky-300;
+  }
+  .btn-ghost {
+    @apply btn border border-line bg-base-750 text-slate-200 hover:bg-base-700;
+  }
+  .nav-link {
+    @apply flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-medium text-slate-400 transition-colors hover:bg-base-750 hover:text-slate-100;
+  }
+  .nav-link-active {
+    @apply bg-base-750 text-white shadow-[inset_2px_0_0_0_theme(colors.accent.DEFAULT)];
+  }
+  .grid-bg {
+    background-image: linear-gradient(rgba(34, 48, 73, 0.5) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(34, 48, 73, 0.5) 1px, transparent 1px);
+    background-size: 28px 28px;
+  }
+}
+
+.section-title {
+  @apply text-sm font-semibold uppercase tracking-wider text-slate-300;
+}

@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+numpy
+scipy
+rasterio
+matplotlib
+networkx
+shapely
+geopandaspip cdcd
